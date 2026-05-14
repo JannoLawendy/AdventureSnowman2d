@@ -2,10 +2,10 @@ using TMPro;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
-public class LandingMenuController : MonoBehaviour
+public class MainMenuController : MonoBehaviour
 {
     public TMP_InputField nameInput;
-    public string gameSceneName = "GameScene";
+    public string gameSceneName = "SampleScene";
     public string highScoreSceneName = "HighScoreScene";
 
     public void StartNewGame()
